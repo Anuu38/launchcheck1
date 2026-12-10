@@ -203,12 +203,12 @@ For AI-written explanations, export a `GEMINI_API_KEY` in the terminal before st
 
 ## Author
 
-**Muhammad Ammar Saleem** — @m2ammar
-BSCS Data Science, KSBL Karachi
+**Anum Imran**
+BSCS, KSBL Karachi
 
 ## Contributors
 
-- *Anum Imran*
+- *Muhammad Ammar Saleem*
 - *Habiba Imtiaz*
 - *Amna Nadeem*
 - *Zainab Fatima*
